@@ -508,25 +508,3 @@ Ship a **Privacy Control Center** — not a settings page refresh. From a list o
 | PRIV-013 | Audit log UI — filterable, CSV export, read-only for all admin roles | Engineering | 5 | 4 |
 
 ---
-
----
-
-# Skills Demonstrated Across All Three Projects
-
-| JD Requirement | Project 1 | Project 2 | Project 3 |
-|---|---|---|---|
-| Validate market size and opportunity | ✓ TAM/SAM/SOM model | — | — |
-| Identify opportunities in market landscape | ✓ Competitive teardown | ✓ DevEx gap analysis | — |
-| Solve ambiguous problems | — | — | ✓ 6-hypothesis framework |
-| Create product requirements documents | ✓ Full PRD | ✓ Vision + roadmap | ✓ PRD + backlog |
-| Define OKRs for one or more teams | ✓ 3 objectives, 9 KRs | ✓ 5 milestones, OKRs each | ✓ 4 KRs |
-| Develop product vision narrative | — | ✓ 6-page exec narrative | — |
-| Drive identification of user needs from research | ✓ 8 interviews, 5 pain points | ✓ 6 interviews, 5 pain points | ✓ 9 interviews, quantitative signals |
-| Advertiser user type | ✓ | — | — |
-| Developer user type | — | ✓ | — |
-| Partner user type | — | ✓ | — |
-| Customer user type | — | — | ✓ |
-| Operator/admin user type | ✓ | ✓ | ✓ |
-| Best-in-class security, privacy, safety | ✓ RBAC, OAuth, IVT | ✓ Scoped keys, TLS | ✓ GDPR, CCPA, COPPA |
-| UX collaboration (wireframes → PRD → iteration) | ✓ | ✓ | ✓ |
-| Go-to-market strategy | ✓ 3-phase GTM | ✓ Tier program | — |
